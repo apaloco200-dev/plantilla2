@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invitación Baby Shower</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-baby"></i> Baby Shower</h1>
+            <h2>¡Celebremos la llegada del bebé!</h2>
+            <div class="baby-name" id="babyName">Emma</div>
+            <p>Te invitamos a compartir este momento especial con nosotros</p>
+        </header>
+        
+        <div class="content">
+            <div class="card">
+                <h3><i class="fas fa-calendar-alt"></i> Detalles del Evento</h3>
+                <div class="info-item">
+                    <i class="fas fa-calendar-day"></i>
+                     <div>
+                        <strong>Fecha:</strong> 15 de Diciembre, 2026
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <strong>Hora:</strong> 3:00 PM - 6:00 PM
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <strong>Lugar:</strong> Salon Los Arcos<br>
+                        <span style="font-size: 0.9em;">Calle Primavera #123, Colonia Jardines</span>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-user-friends"></i>
+                    <div>
+                        <strong>Anfitriones:</strong> María y Carlos
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card">
+                <h3><i class="fas fa-gift"></i> Lista de Regalos</h3>
+                <p>Tu presencia es nuestro mejor regalo, pero si deseas obsequiar algo, aquí algunas ideas:</p>
+                <ul class="gift-list">
+                    <li><i class="fas fa-baby-carriage"></i> Cochecito para bebé</li>
+                    <li><i class="fas fa-tshirt"></i> Ropa para recién nacido</li>
+                    <li><i class="fas fa-bed"></i> Sábanas para cuna</li>
+                    <li><i class="fas fa-bath"></i> Artículos de baño</li>
+                    <li><i class="fas fa-book"></i> Libros infantiles</li>
+                </ul>
+            </div> 
+            
+            <div class="card">
+                <h3><i class="fas fa-info-circle"></i> Información Adicional</h3>
+                <p>¡Ven preparado para divertirnos con juegos, comida deliciosa y mucha alegría!</p>
+                <p>Contaremos con actividades especiales y sorpresas para todos.</p>
+                <p>Por favor, confirma tu asistencia antes del 10 de Diciembre.</p>
+                <div style="text-align: center; margin-top: 20px;">
+                    <button class="btn" id="confirmBtn">Confirmar Asistencia</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="confirmation">
+            <h3>¡Faltan pocos días para el evento!</h3>
+            <div class="counter">
+                <div class="counter-item">
+                    <div class="counter-number" id="days">00</div>
+                    <div class="counter-label">Días</div>
+                </div>
+                <div class="counter-item">
+                    <div class="counter-number" id="hours">00</div>
+                    <div class="counter-label">Horas</div>
+                </div>
+                <div class="counter-item">
+                    <div class="counter-number" id="minutes">00</div>
+                    <div class="counter-label">Minutos</div>
+                </div>
+                <div class="counter-item">
+                    <div class="counter-number" id="seconds">00</div>
+                    <div class="counter-label">Segundos</div>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>Con amor, María y Carlos • Para cualquier pregunta: Alejandro Luna Martinez • Tel: 55468-90950 </p>
+            <p style="margin-top: 10px;">¡Esperamos verte allí!</p>
+        </footer>
+    </div>
+    
+    <!-- Modal para confirmar asistencia -->
+    <div class="modal" id="confirmationModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <h3>Confirmar Asistencia</h3>
+            <p>Por favor, completa la siguiente información:</p>
+            
+            <form id="confirmationForm">
+                <div class="form-group">
+                    <label for="name">Nombre completo:</label>
+                    <input type="text" id="name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Correo electrónico:</label>
+                    <input type="email" id="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="guests">Número de invitados:</label>
+                    <select id="guests" required>
+                        <option value="1">1 persona</option>
+                        <option value="2">2 personas</option>
+                        <option value="3">3 personas</option>
+                        <option value="4">4 personas</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Mensaje para los padres (opcional):</label>
+                    <input type="text" id="message">
+                </div>
+                
+                <button type="submit" class="btn">Confirmar Asistencia</button>
+            </form>
+            
+            <div class="success-message" id="successMessage">
+                ¡Gracias por confirmar tu asistencia! Te esperamos en el baby shower.
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
